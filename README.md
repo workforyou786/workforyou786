@@ -1,7 +1,6 @@
 # Hi, I'm Sahil Khan 👋
 
-🎓 Computer Science Graduate | ML & AI Engineer  
-🚀 Actively seeking Software/ML roles
+🎓 Computer Science Graduate 
 
 
 ## 🌐 Socials:
